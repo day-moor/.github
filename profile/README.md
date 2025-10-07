@@ -7,6 +7,9 @@ Daymoor Connect API and the dispatch, EDI and billing systems behind them.
 ### Build on Daymoor
 
 - Developer portal and API reference: https://developer.daymoor.dev
+- Node.js and TypeScript SDK: [connect-node](https://github.com/day-moor/connect-node)
+- Reference infrastructure for the tracking API: [infra-examples](https://github.com/day-moor/infra-examples)
+- API status: https://status.daymoor.dev
 
 ### Work with us
 
