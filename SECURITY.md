@@ -13,6 +13,9 @@ Email **security@daymoor.com** with:
 
 Please do not open a public issue or pull request for a security problem.
 
+Our current contacts and policy are published in our security.txt:
+https://trust.daymoor.com/.well-known/security.txt
+
 ## What to expect
 
 - We acknowledge reports within two business days.
