@@ -10,6 +10,15 @@ Daymoor Connect API and the dispatch, EDI and billing systems behind them.
 - Node.js and TypeScript SDK: [connect-node](https://github.com/day-moor/connect-node)
 - Reference infrastructure for the tracking API: [infra-examples](https://github.com/day-moor/infra-examples)
 - API status: https://status.daymoor.dev
+- Help centre: https://support.daymoor.com/hc/en-us
+- Engineering blog: https://insights.daymoor.com
+
+### Open source and shared code
+
+- UI kit and design tokens: [design-system](https://github.com/day-moor/design-system)
+- Driver and yard apps: [driver-app](https://github.com/day-moor/driver-app)
+- Our fork of the x12kit EDI parser: [x12-parser](https://github.com/day-moor/x12-parser)
+- The 2016 tracking site, archived: [tracking-classic](https://github.com/day-moor/tracking-classic)
 
 ### Work with us
 
