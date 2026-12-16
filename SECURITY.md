@@ -16,6 +16,9 @@ Please do not open a public issue or pull request for a security problem.
 Our current contacts and policy are published in our security.txt:
 https://trust.daymoor.com/.well-known/security.txt
 
+To encrypt your report, use the security team's OpenPGP key (https://trust.daymoor.com/pgp-key.txt),
+fingerprint `440800B37631E6FFC537B1DF33187717A2D90EEB`. Check the fingerprint before you use it.
+
 ## What to expect
 
 - We acknowledge reports within two business days.
